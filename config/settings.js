@@ -63,7 +63,7 @@ const GALLERY_PHOTOS = [
    Bisa ditambah atau dikurangi paragrafnya.                       */
 const LETTER_PARAGRAPHS = [
   "Keisya, selamat ulang tahun ya! Semoga hari ini kamu bisa menikmati banyak hal kecil yang bikin hati hangat, dan ngerasa disayang sama orang-orang di sekitarmu.",
-  "Aku tahu jadi maba itu banyak banget hal barunya. Ada hari-hari yang bikin bingung, capek, atau rasanya harus menghadapi semuanya sendiri. Tapi lihat deh, kamu sudah sampai sejauh ini. Kamu hebat, dan kamu boleh bangga sama dirimu sendiri.",
+  "Aku tahu jadi maba itu banyak banget hal barunya. Ada hari-hari yang bikin bingung atau capek, apalagi saat kamu harus menghadapi semuanya sendiri. Tapi kamu sudah sampai sejauh ini, dan kamu bisa melewati hal-hal sulit itu meski harus menjalaninya sendirian.",
   "Kamu memang perempuan yang kuat, tapi kamu nggak harus selalu kelihatan kuat. Kalau lagi capek, istirahat dulu. Kalau butuh bantuan, nggak apa-apa buat minta tolong. Kamu tetap berharga, bahkan saat semuanya terasa berat.",
   "Semoga di umur yang baru ini kuliahmu dilancarkan, kamu ketemu banyak hal baik, dan perlahan makin yakin sama kemampuanmu sendiri. Kamu bisa melewati ini, satu langkah kecil setiap kali. Selamat ulang tahun, Keisya. Semoga bahagiamu banyak, ya.",
 ];
