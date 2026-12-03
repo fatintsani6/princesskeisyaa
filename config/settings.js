@@ -20,7 +20,7 @@ const WEBSITE_PIN = "0212";              // ← GANTI PIN
    2. NAMA PENERIMA
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    Nama yang muncul di halaman utama (hero).                      */
-const RECIPIENT_NAME = "Nandita Rona Ayu Wandira"; // ← GANTI NAMA
+const RECIPIENT_NAME = "Keisya";           // ← GANTI NAMA
 
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -31,8 +31,8 @@ const RECIPIENT_NAME = "Nandita Rona Ayu Wandira"; // ← GANTI NAMA
    Lalu ganti judul dan nama artis di bawah ini.                  */
 const MUSIC_TRACKS = [
   {
-    title:  "Sempurna",                   // ← GANTI JUDUL LAGU
-    artist: "Andra and the Backbone",     // ← GANTI NAMA ARTIS
+    title:  "I'd Like to Watch You",             // ← GANTI JUDUL LAGU
+    artist: "Sal Priadi",                   // ← GANTI NAMA ARTIS
     src:    "assets/music/song1.mp3",    //   (nama file mp3 — jangan diubah kecuali nama filenya beda)
     cover:  "assets/music/song1.jpeg",   //   (nama file cover — jangan diubah kecuali nama filenya beda)
     startTime: 0,                           // ← MULAI DARI DETIK KE BERAPA
@@ -48,12 +48,12 @@ const MUSIC_TRACKS = [
 const GALLERY_PHOTOS = [
   { file: "img1.jpeg", caption: "Semoga hari ini banyak hal kecil yang bikin kamu senyum." },  // ← GANTI CAPTION
   { file: "img2.jpeg", caption: "Kamu sudah sejauh ini. Jangan lupa bangga sama diri sendiri." },
-  { file: "img3.jpeg", caption: "Pelan-pelan juga tetap maju, Nandita." },
+  { file: "img3.jpeg", caption: "Pelan-pelan juga tetap maju, Keisya." },
   { file: "img4.jpeg", caption: "Semoga kuliah dan semua hal baru terasa makin ringan." },
   { file: "img5.jpeg", caption: "Kamu boleh istirahat. Nggak harus kuat setiap waktu." },
   { file: "img6.jpeg", caption: "Satu hari sulit bukan berarti kamu nggak mampu." },
   { file: "img7.jpeg", caption: "Semoga banyak hal baik datang di tahun ini." },
-  { file: "img8.jpeg", caption: "Selamat ulang tahun, Nandita. Tetap jadi dirimu sendiri." },
+  { file: "img8.jpeg", caption: "Selamat ulang tahun, Keisya. Tetap jadi dirimu sendiri." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -62,7 +62,10 @@ const GALLERY_PHOTOS = [
    Setiap string adalah satu paragraf.
    Bisa ditambah atau dikurangi paragrafnya.                       */
 const LETTER_PARAGRAPHS = [
-  "Nandita, selamat ulang tahun ya! Semoga selalu sehat, bahagia, dan semua yang kamu inginkan tercapai. Nikmati hari spesialmu!",
+  "Keisya, selamat ulang tahun ya! Semoga hari ini kamu bisa menikmati banyak hal kecil yang bikin hati hangat, dan ngerasa disayang sama orang-orang di sekitarmu.",
+  "Aku tahu jadi maba itu banyak banget hal barunya. Ada hari-hari yang bikin bingung atau capek, apalagi saat kamu harus menghadapi semuanya sendiri. Tapi kamu sudah sampai sejauh ini, dan kamu bisa melewati hal-hal sulit itu meski harus menjalaninya sendirian.",
+  "Kamu memang perempuan yang kuat, tapi kamu nggak harus selalu kelihatan kuat. Kalau lagi capek, istirahat dulu. Kalau butuh bantuan, nggak apa-apa buat minta tolong. Kamu tetap berharga, bahkan saat semuanya terasa berat.",
+  "Semoga di umur yang baru ini kuliahmu dilancarkan, kamu ketemu banyak hal baik, dan perlahan makin yakin sama kemampuanmu sendiri. Kamu bisa melewati ini, satu langkah kecil setiap kali. Selamat ulang tahun, Keisya. Semoga bahagiamu banyak, ya.",
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -110,7 +113,7 @@ const WISHES = [
   { icon: "star",    text: "Kalau capek, istirahat ya. Kamu nggak perlu menyelesaikan semuanya sekaligus." },
   { icon: "compass", text: "Semoga setiap langkah kecil membawamu lebih dekat ke hal-hal yang kamu impikan." },
   { icon: "anchor",  text: "Kamu kuat, tapi kamu juga boleh minta ditemani. Nggak harus menghadapi semuanya sendirian." },
-  { icon: "heart",   text: "Selamat ulang tahun, Nandita. Semoga tahun ini baik banget sama kamu." },
+  { icon: "heart",   text: "Selamat ulang tahun, Keisya. Semoga tahun ini baik banget sama kamu." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
